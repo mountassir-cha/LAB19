@@ -1,0 +1,24 @@
+﻿# APK files
+*.apk
+*.ap_
+
+# Keystore
+*.jks
+*.keystore
+*.pem
+
+# Generated files
+snake_smali/
+temp/
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ico
+
+# IDE
+.idea/
+.vscode/
+*.suo
